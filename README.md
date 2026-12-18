@@ -1,3 +1,5 @@
+![CI](https://github.com/tiaraaahn/ci-krs-231011403256/actions/workflows/ci.yml/badge.svg)
+
 # Praktik Pertemuan 14 (contoh mini): pipeline CI tanpa instalasi paket
 
 Contoh paling sederhana untuk mencoba continuous testing dengan GitHub Actions.
